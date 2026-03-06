@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Aniversário, Ana Vitória 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff9ec4, #ffc3e6);
+    text-align: center;
+    color: white;
+}
+
+header {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.message {
+    padding: 30px;
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6em;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    color: #ff4da6;
+    cursor: pointer;
+    margin: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff4da6;
+    color: white;
+}
+
+footer {
+    padding: 20px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎉 Feliz Aniversário, meu amor🎉</h1>
+    <h2>Ana Vitória Dias 💖</h2>
+</header>
+
+<section class="gallery">
+    <img src="foto1.jpg" alt="Você é o meu tudo">
+    <img src="foto2.jpg" alt="Minha preta">
+    <img src="foto3.jpg" alt="Você é a minha vida">
+    <img src="foto4.jpg" alt="Minha escolhida">
+    <img src="foto5.jpg" alt="Minha prometida">
+</section>
+
+<section class="message">
+    <p>
+        Meu amor, hoje o mundo ficou mais bonito porque é o dia em que você nasceu.
+        Eu agradeço todos os dias por ter você na minha vida.
+    </p>
+
+    <p>
+        Que seu novo ano venha com saúde, felicidade, conquistas e muitos sonhos realizados.
+        Eu quero estar ao seu lado em cada um deles.
+    </p>
+
+    <p>
+        Você é minha alegria, minha paz e meu maior presente.
+        Eu te amo infinitamente. ❤️
+    </p>
+
+    <button onclick="mostrarSurpresa()">Clique para uma surpresa 💌</button>
+
+    <p id="surpresa" style="display:none; margin-top:20px; font-size:1.3em;">
+        Prometo te amar, cuidar de você e construir um futuro lindo ao seu lado.
+        Feliz vida, minha princesa! 👑💖
+    </p>
+</section>
+
+<footer>
+    Feito com amor por quem mais te ama 💘
+</footer>
+
+<script>
+function mostrarSurpresa() {
+    document.getElementById("surpresa").style.display = "block";
+}
+</script>
+
+</body>
+</html>
